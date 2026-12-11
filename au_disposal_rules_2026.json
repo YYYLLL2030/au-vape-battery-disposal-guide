@@ -1,74 +1,143 @@
 {
   "dataset": "Australia Embedded Lithium Battery & Disposable Vape Disposal Reference",
-  "version": "2026.12",
+  "version": "2026.2",
+  "release_tag": "v2026.2",
+  "last_verified": "2026-12-11",
   "country": "AU",
-  "audience": "Adults 18+ / Consumer Safety Reference",
+  "audience": "Adults 18+ / Non-Commercial Consumer Fire-Safety & Waste Reference",
+  "license": "CC-BY-4.0 OR MIT",
+  "maintainer": "Puffo Australia Consumer & Battery Safety Notes (independent of Puffco and Italy's Puff Store)",
   "source_guide": "https://www.puffo.store/pages/guide-vape-storage-and-care",
-  "regulatory_reference": "https://www.puffo.store/pages/vaping-laws-australia",
   "b_cycle_supermarket_bins_allowed": false,
   "kerbside_bin_allowed": false,
+  "national_portals": {
+    "b_cycle": {
+      "name": "B-cycle Australia",
+      "url": "https://bcycle.com.au/",
+      "accepts_sealed_vapes": false,
+      "last_verified": "2026-12-11",
+      "notes": "Retail B-cycle drop-off boxes (Woolworths, Coles, Aldi, Bunnings, Officeworks) handle loose household dry-cell batteries only and exclude sealed vapes / e-cigarettes."
+    },
+    "planet_ark": {
+      "name": "Planet Ark RecyclingNearYou",
+      "url": "https://recyclingnearyou.com.au/",
+      "last_verified": "2026-12-11",
+      "notes": "National postcode directory for local council hazardous-waste and e-waste drop-off desks."
+    }
+  },
+  "summer_storage_thresholds": {
+    "ambient_caution_celsius": 40,
+    "parked_vehicle_hazard_celsius": 50,
+    "guidance": "Store intact spent devices upright inside a cool, dry, non-flammable lidded glass or metal container away from direct Australian summer heat (>40 C), parked vehicle cabins (>50 C), loose metal objects, children, and pets until council drop-off."
+  },
   "safe_handling_rules": [
-    "Never place disposable vapes or sealed pods in household landfill or yellow kerbside recycling bins.",
-    "Do not drop vapes into supermarket B-cycle battery boxes (B-cycle excludes vapes due to sealed e-liquid residue and embedded cells).",
-    "Never pry open, crush, or puncture the casing to remove the lithium-ion cell.",
-    "Store spent devices in a cool, dry, non-flammable container out of direct heat (>40 C) and away from children and pets."
+    "Never place disposable vapes or sealed pods in household landfill (red lid) or kerbside recycling (yellow lid) wheelie bins.",
+    "Do not drop sealed disposable vapes into supermarket or hardware B-cycle battery boxes (B-cycle excludes vapes due to sealed e-liquid residue and embedded lithium pouch cells).",
+    "Never pry open, crush, or puncture a sealed housing to extract the internal lithium-ion cell.",
+    "Store spent devices upright in a cool, dry, non-flammable container away from summer heat (>40 C), parked cars, coins/keys, children, and pets.",
+    "If a device is swollen, hissing, unusually hot, or leaking, isolate it outdoors on a non-combustible surface (brick/concrete) inside dry sand in a metal container and contact your local council hazardous-waste desk."
   ],
+  "quit_support_au": {
+    "service": "Quitline Australia",
+    "phone": "13 7848",
+    "url": "https://www.quit.org.au/"
+  },
   "jurisdictions": [
     {
       "code": "NSW",
       "name": "New South Wales",
       "program": "NSW EPA Community Recycling Centres (CRCs) & Household Chemical CleanOut",
-      "notes": "Contact your nearest CRC or council hazardous-waste line first to confirm embedded-battery vape acceptance.",
-      "official_url": "https://www.epa.nsw.gov.au/your-environment/recycling-and-reuse/household-recycling-overview/find-crcs-or-hcco"
+      "kerbside_accepted": false,
+      "b_cycle_accepted": false,
+      "ewaste_landfill_ban": false,
+      "notes": "Confirm embedded-battery device acceptance and household quantity limits with your nearest CRC or council hazardous-waste line before travelling.",
+      "official_url": "https://www.epa.nsw.gov.au/Your-environment/Recycling-and-reuse/household-recycling-overview/find-crcs-or-hcco",
+      "secondary_url": "",
+      "last_verified": "2026-12-11"
     },
     {
       "code": "VIC",
       "name": "Victoria",
-      "program": "Sustainability Victoria Detox Your Home & Council Transfer Stations",
-      "notes": "Victoria has banned e-waste from landfill; use designated council hazardous/e-waste drop-off desks.",
-      "official_url": "https://www.sustainability.vic.gov.au/recycling-and-reducing-waste/at-home/dispose-of-household-waste/detox-your-home"
+      "program": "DEECA Victoria Batteries & E-Waste Drop-Off / Council Transfer Stations & Detox Your Home",
+      "kerbside_accepted": false,
+      "b_cycle_accepted": false,
+      "ewaste_landfill_ban": true,
+      "notes": "Victoria has banned e-waste from landfill since 2019; deliver sealed embedded-battery items to staffed council e-waste/hazardous drop-off desks (Detox Your Home handles household chemicals).",
+      "official_url": "https://www.environment.vic.gov.au/household-waste-recycling/ewaste",
+      "secondary_url": "https://www.environment.vic.gov.au/hazardous-household-chemicals/detox-your-home",
+      "last_verified": "2026-12-11"
     },
     {
       "code": "QLD",
       "name": "Queensland",
-      "program": "Local Council Resource Recovery Centres (Hazardous / Embedded Battery Desk)",
-      "notes": "Check local council transfer station rules (Brisbane, Gold Coast, Sunshine Coast, Townsville) for embedded-battery drop-off.",
-      "official_url": "https://www.qld.gov.au/environment/management/waste/recovery/reduction/ewaste"
+      "program": "Queensland Recycling & Local Council Resource Recovery Centres (Hazardous / Embedded Battery Desk)",
+      "kerbside_accepted": false,
+      "b_cycle_accepted": false,
+      "ewaste_landfill_ban": false,
+      "notes": "Check your local council transfer station / Resource Recovery Centre (Brisbane, Gold Coast, Sunshine Coast, Townsville, and regional councils) for embedded-battery hazardous-waste bays.",
+      "official_url": "https://www.qld.gov.au/environment/waste-reduction-recycling/recycling",
+      "secondary_url": "",
+      "last_verified": "2026-12-11"
     },
     {
       "code": "WA",
       "name": "Western Australia",
       "program": "Waste Authority WA Household Hazardous Waste (HHW) Program",
-      "notes": "Deliver to participating HHW drop-off facilities; do not place in supermarket battery tubes.",
-      "official_url": "https://www.wasteauthority.wa.gov.au/programs/view/household-hazardous-waste"
+      "kerbside_accepted": false,
+      "b_cycle_accepted": false,
+      "ewaste_landfill_ban": false,
+      "notes": "Deliver sealed lithium devices to participating HHW permanent drop-off facilities; do not place whole vapes in retail B-cycle battery tubes.",
+      "official_url": "https://www.wasteauthority.wa.gov.au/programs/view/household-hazardous-waste",
+      "secondary_url": "",
+      "last_verified": "2026-12-11"
     },
     {
       "code": "SA",
       "name": "South Australia",
       "program": "Green Industries SA / Which Bin SA Hazardous Waste Depots",
-      "notes": "Use council hazardous-waste drop-off or SA e-waste collection points listed on Which Bin SA.",
-      "official_url": "https://www.whichbin.sa.gov.au/"
+      "kerbside_accepted": false,
+      "b_cycle_accepted": false,
+      "ewaste_landfill_ban": true,
+      "notes": "E-waste is banned from SA landfill; use staffed council hazardous-waste drop-off depots listed via Which Bin SA.",
+      "official_url": "https://www.whichbin.sa.gov.au/",
+      "secondary_url": "",
+      "last_verified": "2026-12-11"
     },
     {
       "code": "TAS",
       "name": "Tasmania",
       "program": "Local Council Waste Transfer Stations (Rethink Waste Tasmania)",
-      "notes": "Check municipal transfer station hazardous e-waste acceptance before drop-off.",
-      "official_url": "https://rethinkwaste.com.au/"
+      "kerbside_accepted": false,
+      "b_cycle_accepted": false,
+      "ewaste_landfill_ban": false,
+      "notes": "Confirm municipal transfer station hazardous / embedded-battery desk hours via Rethink Waste Tasmania before visiting.",
+      "official_url": "https://rethinkwaste.com.au/",
+      "secondary_url": "",
+      "last_verified": "2026-12-11"
     },
     {
       "code": "ACT",
       "name": "Australian Capital Territory",
       "program": "ACT NoWaste Resource Management Centres (Mitchell & Mugga Lane)",
-      "notes": "Use dedicated hazardous/e-waste bays; never dispose in household red or yellow bins.",
-      "official_url": "https://www.cityservices.act.gov.au/recycling-and-waste"
+      "kerbside_accepted": false,
+      "b_cycle_accepted": false,
+      "ewaste_landfill_ban": false,
+      "notes": "Use dedicated hazardous / embedded-battery bays at Mitchell or Mugga Lane Resource Management Centres; never place in household red or yellow bins.",
+      "official_url": "https://www.cityservices.act.gov.au/recycling-and-waste",
+      "secondary_url": "",
+      "last_verified": "2026-12-11"
     },
     {
       "code": "NT",
       "name": "Northern Territory",
-      "program": "Municipal Waste Transfer Stations (e.g. Shoal Bay Waste Management Facility)",
-      "notes": "Confirm hazardous embedded-battery drop-off hours with local council waste services.",
-      "official_url": "https://www.darwin.nt.gov.au/resident-services/waste-recycling"
+      "program": "Municipal Waste Transfer Stations (e.g. Shoal Bay Waste Management Facility, Darwin)",
+      "kerbside_accepted": false,
+      "b_cycle_accepted": false,
+      "ewaste_landfill_ban": false,
+      "notes": "Confirm hazardous embedded-battery drop-off hours with local council waste services (e.g. City of Darwin / Alice Springs).",
+      "official_url": "https://www.darwin.nt.gov.au/resident-services/waste-recycling",
+      "secondary_url": "",
+      "last_verified": "2026-12-11"
     }
   ]
 }

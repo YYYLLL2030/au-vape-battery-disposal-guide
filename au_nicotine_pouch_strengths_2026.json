@@ -1,48 +1,45 @@
 {
-  "dataset": "Nicotine Pouch Strength & Format Reference (Australia Consumer Comparison, 18+)",
-  "version": "2026.12",
-  "source_guide": "https://www.puffo.store/pages/nicotine-pouches-guide-australia",
-  "note": "Strengths reflect standard manufacturer EU/global distributions; always verify the exact printed mg/pouch and mg/g on your specific can before use.",
+  "dataset": "Nicotine Pouch Strength & Format Reference (Non-Commercial Manufacturer Specification Table, Adults 18+)",
+  "version": "2026.2",
+  "last_verified": "2026-12-11",
+  "license": "CC-BY-4.0 OR MIT",
+  "note": "Non-commercial technical reference compiled from published EU/global manufacturer label tiers. Contains zero retail pricing or storefront product links. Always verify printed mg/pouch and mg/g on the physical container. Adults 18+ only; nicotine is an addictive substance. Free AU quit support: Quitline 13 7848 (quit.org.au).",
   "brands": [
     {
       "brand": "ZYN",
       "manufacturer": "Swedish Match",
       "format": "Mini Dry / Slim All-White",
       "typical_tiers": [
-        { "tier": "Light (Mini Dry)", "mg_per_pouch": "3 mg", "sensation": "Mild smooth release", "beginner_friendly": true },
-        { "tier": "Regular / Medium", "mg_per_pouch": "6–6.5 mg", "sensation": "Balanced smooth release", "beginner_friendly": true },
-        { "tier": "Strong (Slim)", "mg_per_pouch": "9–11 mg", "sensation": "Pronounced cool / mint hit", "beginner_friendly": false }
-      ],
-      "reference_url": "https://www.puffo.store/products/zyn-nicotine-pouches"
+        { "tier": "Light (Mini Dry)", "mg_per_pouch": "3 mg", "sensation": "Mild smooth release" },
+        { "tier": "Regular / Medium", "mg_per_pouch": "6–6.5 mg", "sensation": "Balanced smooth release" },
+        { "tier": "Strong (Slim)", "mg_per_pouch": "9–11 mg", "sensation": "Pronounced cool / mint release" }
+      ]
     },
     {
       "brand": "VELO",
       "manufacturer": "British American Tobacco (BAT)",
       "format": "Slim All-White (20–21 pouches/can, ~0.7 g/pouch)",
       "typical_tiers": [
-        { "variant": "Caribbean Spirit (3 Dots)", "mg_per_pouch": "9.8–10 mg", "mg_per_gram": "14–14.3 mg/g", "sensation": "Standard smooth (pineapple/coconut)", "beginner_friendly": false },
-        { "variant": "Cinnamon Flame (3 Dots)", "mg_per_pouch": "10 mg", "mg_per_gram": "14.3 mg/g", "sensation": "HEATING (warming spice)", "beginner_friendly": false },
-        { "variant": "Lime Flame (3 Dots)", "mg_per_pouch": "8–10 mg", "mg_per_gram": "11.4–12.3 mg/g", "sensation": "HEATING (citrus jalapeno warmth)", "beginner_friendly": false }
-      ],
-      "reference_url": "https://www.puffo.store/products/velo"
+        { "variant": "Caribbean Spirit (3 Dots)", "mg_per_pouch": "9.8–10 mg", "mg_per_gram": "14–14.3 mg/g", "sensation": "Standard smooth (pineapple/coconut)" },
+        { "variant": "Cinnamon Flame (3 Dots)", "mg_per_pouch": "10 mg", "mg_per_gram": "14.3 mg/g", "sensation": "Heating (warming spice)" },
+        { "variant": "Lime Flame (3 Dots)", "mg_per_pouch": "8–10 mg", "mg_per_gram": "11.4–12.3 mg/g", "sensation": "Heating (citrus jalapeno warmth)" }
+      ]
     },
     {
       "brand": "Xtrime",
       "manufacturer": "NGP Empire",
       "format": "Slim All-White (20 pouches/can, ~0.77–0.8 g/pouch)",
       "typical_tiers": [
-        { "tier": "#9 Strong (3/4 Dots)", "mg_per_pouch": "~12.4–12.8 mg", "mg_per_gram": "16 mg/g", "sensation": "Crisp cool / fruit kick", "beginner_friendly": false }
-      ],
-      "reference_url": "https://www.puffo.store/products/xtrime-nicotine-pouches"
+        { "tier": "#9 Strong (3/4 Dots)", "mg_per_pouch": "~12.4–12.8 mg", "mg_per_gram": "16 mg/g", "sensation": "Crisp cool / fruit release" }
+      ]
     },
     {
       "brand": "Chapo White",
       "manufacturer": "Nicobros (Europe)",
       "format": "Slim All-White (20 pouches/can, 0.8 g/pouch)",
       "typical_tiers": [
-        { "tier": "Extreme Strong", "mg_per_pouch": "~13.2 mg", "mg_per_gram": "16.5 mg/g", "sensation": "High-intensity fast release", "beginner_friendly": false }
-      ],
-      "reference_url": "https://www.puffo.store/products/chapo-white-nicotine-pouches"
+        { "tier": "Extreme Strong", "mg_per_pouch": "~13.2 mg", "mg_per_gram": "16.5 mg/g", "sensation": "High-intensity fast release" }
+      ]
     }
   ]
 }

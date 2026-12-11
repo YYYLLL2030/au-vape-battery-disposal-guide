@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you cite or reuse this open Australian battery disposal reference dataset, please cite it as below."
+type: dataset
+title: "Australia Embedded Lithium Battery & Disposable Vape Safe Disposal Reference Dataset (2026)"
+version: "2026.2"
+date-released: "2026-12-11"
+license: "MIT"
+repository-code: "https://github.com/YYYLLL2030/au-vape-battery-disposal-guide"
+url: "https://yyylll2030.github.io/au-vape-battery-disposal-guide/"
+authors:
+  - name: "Puffo Australia Consumer & Battery Safety Notes"
+keywords:
+  - "Australia"
+  - "lithium-ion battery disposal"
+  - "embedded battery waste"
+  - "B-cycle exclusion"
+  - "council hazardous waste"
+  - "fire safety"
+  - "open dataset"
+abstract: "Non-commercial open reference dataset (JSON + CSV) mapping state-by-state embedded lithium-ion battery and sealed disposable vape disposal pathways across all 8 Australian states and territories, including live-verified EPA/council URLs, B-cycle exclusion flags, and summer heatwave holding guidance. Adults 18+."
