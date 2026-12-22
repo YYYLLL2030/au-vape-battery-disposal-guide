@@ -3,6 +3,7 @@ message: "If you cite or reuse this open Australian battery disposal reference d
 type: dataset
 title: "Australia Embedded Lithium Battery & Disposable Vape Safe Disposal Reference Dataset (2026)"
 version: "2026.2"
+doi: "10.5281/zenodo.25371544"
 date-released: "2026-12-11"
 license: "MIT"
 repository-code: "https://github.com/YYYLLL2030/au-vape-battery-disposal-guide"
