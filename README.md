@@ -1,8 +1,11 @@
 # Australia Embedded Lithium Battery & Disposable Vape Safe Disposal Guide (v2026.2)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25371544.svg)](https://doi.org/10.5281/zenodo.25371544)
+
 Non-commercial, open-source consumer fire-safety reference dataset mapping **state-by-state embedded lithium-ion battery disposal pathways** across all **8 Australian states and territories**, live-verified on **`2026-12-11`** for adult consumers (18+), local councils, sustainability educators, and journalists.
 
 - **Static GitHub Pages viewer:** https://yyylll2030.github.io/au-vape-battery-disposal-guide/
+- - **Permanent Zenodo Open Dataset Archive (DOI):** https://doi.org/10.5281/zenodo.25371544 (Concept DOI: 10.5281/zenodo.25371543)
 - **Open data downloads:** [`au_disposal_rules_2026.json`](./au_disposal_rules_2026.json) · [`au_disposal_rules_2026.csv`](./au_disposal_rules_2026.csv)
 - **Interactive AU 8-State Lookup & Summer Storage Reference (Puffo Australia):** https://www.puffo.store/pages/guide-vape-storage-and-care
 
